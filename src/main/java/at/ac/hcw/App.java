@@ -9,12 +9,13 @@ import java.util.Arrays;
 
 /**
  * Minimal TCP client.
- * Usage: App text <message>
+ * Usage: App text <message> 
+ * .\gradlew run --args="text Hallo Welt"
  *        App file <path>   (any binary data, e.g. images)
  */
 public class App {
     static final String HOST = "localhost";
-    static final int PORT = 5000;
+    static final int PORT = 3000;
 
     public static void main(String[] args) throws Exception {
         if (args.length < 2 || !(args[0].equals("text") || args[0].equals("file"))) {
